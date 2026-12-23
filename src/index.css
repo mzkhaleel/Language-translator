@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --font-hindi: "Noto Sans Devanagari", "DM Sans", sans-serif;
+    --font-urdu: "Noto Nastaliq Urdu", "Noto Sans Arabic", serif;
+    --font-kannada: "Noto Sans Kannada", "DM Sans", sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.font-latin {
+  font-family: var(--font-body);
+  line-height: 1.65;
+}
+
+.font-hindi {
+  font-family: var(--font-hindi);
+  line-height: 1.8;
+}
+
+.font-urdu {
+  font-family: var(--font-urdu);
+  line-height: 2.25;
+}
+
+.font-kannada {
+  font-family: var(--font-kannada);
+  line-height: 1.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

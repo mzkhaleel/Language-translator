@@ -1,0 +1,8 @@
+{
+  "name": "BhashaDesk",
+  "description": "Text and document translator supporting English, Hindi, Urdu, and Kannada with PDF and Microsoft Word export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
