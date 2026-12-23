@@ -1,0 +1,21 @@
+
+{
+  "id": "/",
+  "name": "BhashaDesk",
+  "short_name": "BhashaDesk",
+  "description": "Translate text and documents between languages.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
